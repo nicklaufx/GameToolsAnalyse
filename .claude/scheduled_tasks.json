@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": "8628d37a",
+      "cron": "23 9 1 5 *",
+      "prompt": "## 月度 UE 插件市场信号扫描\n\n你正在维护一个 UE 插件机会筛选系统，位于 /e/Dev/GameToolsAnalyse/。\n\n### 任务流程\n\n**第 1 步：搜索新信号**\n在以下渠道搜索最近 30 天的新信息：\n- Fab.com：新上架的 UE 工具类插件、热门/畅销排行变化\n- Reddit (r/unrealengine, r/gamedev)：新的痛点讨论、工具推荐帖\n- Epic Forums：新的工具类插件发布、用户需求讨论\n- GitHub：新的 UE 开源工具项目\n\n搜索关键词：\n- \"unreal engine plugin 2026\"\n- \"UE5 best plugins\"\n- \"unreal engine tool\" site:fab.com\n- \"unreal engine\" pain point / workflow / naming / texture / shader\n- r/unrealengine plugin recommendation\n\n**第 2 步：评估新信号**\n对每个发现的新信号，判断：\n1. 是否已在机会池中（检查 system/01_opportunity_pool.md）\n2. 是否值得收录（与现有赛道相关、有新痛点信号、有新竞品）\n3. 给出初步价值评分（高/中/低）\n\n**第 3 步：更新文件**\n- 将新发现的产品/赛道/信号追加到 system/01_opportunity_pool.md，遵循现有表格格式\n- 如果发现与 Tier 1 对象（T-001 资产命名, T-002 纹理优化）高度相关的新信息，同步更新 system/02_competitor_cards.md\n- 更新 README.md 中的数据规模统计\n\n**第 4 步：生成月报摘要**\n向用户报告：\n- 本月新发现了几条信号\n- 有无值得关注的新竞品或市场变化\n- 对现有 Tier 1 方向的影响\n- 建议是否需要调整优先级\n\n**重要**：完成后提醒用户安排下一次月度扫描。",
+      "createdAt": 1777015270866
+    }
+  ]
+}

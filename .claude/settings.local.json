@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(wc -l \"E:/Dev/GameToolsAnalyse/system/\"*.md \"E:/Dev/GameToolsAnalyse/README.md\")"
+    ]
+  }
+}
